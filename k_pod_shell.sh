@@ -1,1 +1,3 @@
-kubectl -n $NAMESPACE exec -it $POD -- bash
+# Get pod's shell access.
+
+kubectl -n $NAMESPACE exec -it $POD -- sh
